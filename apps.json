@@ -167,6 +167,23 @@
       "downloads": "1+",
       "updated": "27 Kas 2026",
       "counterKey": "app-siper"
+    },
+    {
+      "id": "11",
+      "name": "Flux",
+      "packageName": "com.davutilan.flux",
+      "version": "1.1",
+      "versionCode": 2,
+      "size": "2.4 MB",
+      "description": "Reklam engelleyicili tarayıcı ve indirme yöneticisi. Sayfadaki video ve altyazıları bulur, indirmeyi kaldığı yerden sürdürür.",
+      "developer": "MCMVll",
+      "apkUrl": "https://github.com/MCMVll/darkdeep/raw/refs/heads/main/flux.apk",
+      "releaseNotes": "• İlk sürüm yayınlandı.",
+      "category": "Araçlar",
+      "rating": 5.0,
+      "downloads": "1+",
+      "updated": "22 Ara 2026",
+      "counterKey": "app-flux"
     }
   ],
   "counterNamespace": "oxelira-mcmvll"
