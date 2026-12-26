@@ -1,5 +1,5 @@
 {
-  "announcement": "🎮 İlk oyunumuz geldi: Çapraz Bulmaca! İnternetsiz oynanır, bölümler gittikçe zorlaşır. İstek ve görüşleriniz için bize maille ulaşabilirsiniz.",
+  "announcement": "🦉 Yeni eklendi: Tünek! 5 zorluk, 500 bölüm ve her gün yeni bir mantık bulmacası. İnternetsiz ve reklamsız. İstek ve görüşleriniz için bize maille ulaşabilirsiniz.",
   "apps": [
     {
       "id": "1",
@@ -184,6 +184,23 @@
       "downloads": "1+",
       "updated": "22 Ara 2026",
       "counterKey": "app-flux"
+    },
+    {
+      "id": "12",
+      "name": "Tünek",
+      "packageName": "com.darkdeep.tunek",
+      "version": "1.1",
+      "versionCode": 2,
+      "size": "0.1 MB",
+      "description": "Baykuşları dallarına yerleştir! Kolaydan Efsane'ye 5 zorluk, 500 bölüm ve her gün yeni bir mantık bulmacası. İnternetsiz, reklamsız.",
+      "developer": "MCMVll",
+      "apkUrl": "https://github.com/MCMVll/darkdeep/raw/refs/heads/main/Tunek.apk",
+      "releaseNotes": "• Yeni eklendi!\n• 5 zorluk seviyesi, 500 bölüm\n• Günün Tüneği: her gün yeni bulmaca\n• Nedenini açıklayan ipuçları",
+      "category": "Oyunlar",
+      "rating": 5.0,
+      "downloads": "1+",
+      "updated": "26 Ara 2026",
+      "counterKey": "app-tunek"
     }
   ],
   "counterNamespace": "oxelira-mcmvll"
